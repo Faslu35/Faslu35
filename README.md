@@ -39,6 +39,9 @@ My website for tech updates, early app feature updates and concepts: [faslu35.co
 - [FusionMindLabs](https://fusionmindlabs.com/blogs/threads-tests-interests-on-profiles/)
 - [Reddit r/ThreadsApp](https://www.reddit.com/r/ThreadsApp/comments/15y61u5/per_zuck_threads_for_web_rolling_out_over_the/)
 
+- [Matt Navarra Geekout](https://geekout.mattnavarra.com/p/sweet-dreams-my-austin-x)
+- [TechBriefly](https://techbriefly.com/2023/10/23/instagram-sticker-photo-cut-out/)
+
 </details>
 
 ### Find me
