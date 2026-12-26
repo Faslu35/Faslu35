@@ -43,7 +43,7 @@ My website for tech updates, early app feature updates and concepts: [faslu35.co
 
 </details>
 
-Thank you to everyone who has shared or credited my work along the way. If you would like to use a screenshot, or get in touch about a feature or concept, you can reach me through [faslu35.com](https://faslu35.com) or the links below.
+Thank you to everyone who has shared or credited my work along the way. If you would like to use a screenshot, or get in touch about a feature or concept, you can reach me at [contact@faslu35.com](mailto:contact@faslu35.com), on [Telegram](https://t.me/Faslu35), or through [faslu35.com](https://faslu35.com).
 
 ### Find me
 [Website](https://faslu35.com) · [WhatsApp Channel](https://whatsapp.com/channel/0029Va4WWDhK5cD70MNeY038) · [X](https://x.com/Faslu_35) · [Instagram](https://instagram.com/faslu_.35) · [Threads](https://threads.net/@faslu_.35) · [Telegram](https://t.me/Faslu35)
