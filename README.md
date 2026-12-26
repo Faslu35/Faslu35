@@ -18,17 +18,26 @@ Interested in AI and cybersecurity, and exploring a lot more along the way.
 My website for tech updates, early app feature updates and concepts: [faslu35.com](https://faslu35.com)
 
 ### Featured in
-- [TechCrunch](https://techcrunch.com/2025/03/07/threads-tests-adding-interests-on-profiles-to-connect-users-with-topical-discussions/?rand=7247%2F) — Threads "Interests" feature, image credit @faslu_35
+- [TechCrunch](https://techcrunch.com/2025/03/07/threads-tests-adding-interests-on-profiles-to-connect-users-with-topical-discussions/) — Threads "Interests" feature, image credit @faslu_35
 - [Social Media Today](https://www.socialmediatoday.com/news/threads-interests-on-user-profiles/741865/) — "app researcher @faslu_35"
-- [NewsBytes](https://www.newsbytesapp.com/news/science/threads-testing-interests-for-user-profiles-how-does-it-work/story) — Threads "Interests" feature example by @faslu_35
-- [GadInsider](https://www.gadinsider.com/meta-owned-threads-tests-profile-interests-feature-to-improve-engagement-14800) — Threads profile "Interests" feature
+- [Yahoo Finance](https://sg.finance.yahoo.com/news/threads-tests-adding-interests-profiles-192408314.html) — Threads "Interests" feature
+- [gHacks](https://www.ghacks.net/2023/10/23/instagram-cut-out-stickers-from-photos/) — Instagram cut-out stickers, post by @Faslu_35
+- [We Are Social](https://wearesocial.com/sg/blog/2025/03/we-are-socials-asia-tuesday-tune-up-34/) — image credit @faslu_35 on Threads
+- [Brandwatch](https://www.brandwatch.com/blog/5-social-media-news-stories-you-need-to-read-this-week/) — social media news roundup
 
 <details>
 <summary>More mentions</summary>
 
+- [NewsBytes](https://www.newsbytesapp.com/news/science/threads-testing-interests-for-user-profiles-how-does-it-work/story)
+- [GadInsider](https://www.gadinsider.com/meta-owned-threads-tests-profile-interests-feature-to-improve-engagement-14800)
+- [RPP Noticias](https://rpp.pe/tecnologia/facebook/threads-ya-comienza-el-despliegue-de-su-esperada-version-web-noticia-1501606) (Spanish)
+- [Semana](https://www.semana.com/tecnologia/articulo/whatsapp-presento-cambio-que-confundio-a-muchos-y-que-los-puede-llevar-a-aplicacion-equivocada-aparecera-pronto-en-su-telefono/202517/) (Spanish)
+- [Chip.cz](https://www.chip.cz/tipy-triky/pouzivate-whatsapp-opravdu-casto-pak-se-vam-mohla-hodit-tato-nova-funkce) (Czech)
+- [Techlade](https://techlade.vn/threads-cap-nhat-them-muc-so-thich-vao-ho-so-giup-nguoi-dung-ket-noi-theo-chu-de/) (Vietnamese)
 - [TechBooky](https://www.techbooky.com/threads-tests-adding-interests-to-profiles-for-relevant-conversations/)
 - [Tech Weekly](https://techweekly.co.za/2025/03/08/threads-tests-new-interests-feature-for-enhanced-user-connections-in-topical-discussions/)
 - [FusionMindLabs](https://fusionmindlabs.com/blogs/threads-tests-interests-on-profiles/)
+- [Reddit r/ThreadsApp](https://www.reddit.com/r/ThreadsApp/comments/15y61u5/per_zuck_threads_for_web_rolling_out_over_the/)
 
 </details>
 
