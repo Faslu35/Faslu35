@@ -41,6 +41,9 @@ My website for tech updates, early app feature updates and concepts: [faslu35.co
 - [TechBriefly](https://techbriefly.com/2023/10/23/instagram-sticker-photo-cut-out/)
 - [Reddit r/ThreadsApp](https://www.reddit.com/r/ThreadsApp/comments/15y61u5/per_zuck_threads_for_web_rolling_out_over_the/)
 
+- [TopTechNews](https://www.toptechnews.de/2026/12/22/whatsapp-kurze-videos-automatisch-wiederholen-deaktivieren/) (Germany, German) — WhatsApp "Loop short videos" setting shown by Faslu (@Faslu_35)
+- [Innovations.fr](https://innovations.fr/threads-revolutionne-les-profils-avec-les-interets/) (France, French) — Threads Interests screenshot shared by @faslu_35
+
 </details>
 
 Thank you to everyone who has shared or credited my work along the way. If you would like to use a screenshot, or get in touch about a feature or concept, you can reach me at [contact@faslu35.com](mailto:contact@faslu35.com), on [Telegram](https://t.me/Faslu35), or through [faslu35.com](https://faslu35.com).
